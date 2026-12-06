@@ -16,7 +16,7 @@
   --kd-radius: 4px;
 }
 
-[data-md-color-scheme="default"] {
+[data-md-color-scheme='default'] {
   --md-primary-fg-color: var(--kd-ink);
   --md-primary-fg-color--light: #3a3b3f;
   --md-primary-fg-color--dark: #111214;
@@ -30,7 +30,7 @@
   --md-typeset-a-color: var(--kd-signal-hover);
 }
 
-[data-md-color-scheme="slate"] {
+[data-md-color-scheme='slate'] {
   --md-hue: 220;
   --md-primary-fg-color: #1f2022;
   --md-primary-fg-color--light: #303134;

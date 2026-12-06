@@ -1,3 +1,10 @@
 out
 .next
 package-lock.json
+test-results
+playwright-report
+.lighthouseci
+site
+.superpowers
+.claude
+docs/**/*.md

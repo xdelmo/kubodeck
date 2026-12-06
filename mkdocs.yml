@@ -1,7 +1,7 @@
 site_url: https://xdelmo.github.io/kubodeck/
 site_name: KuboDeck — Architecture & Engineering
 site_description: Documentazione tecnica e architettura di KuboDeck, configuratore web di deck box stampabili in 3D
-copyright: "&copy; 2026 xdelmo &middot; KuboDeck"
+copyright: '&copy; 2026 xdelmo &middot; KuboDeck'
 
 exclude_docs: |
   superpowers/
@@ -16,18 +16,18 @@ theme:
     text: Plus Jakarta Sans
     code: JetBrains Mono
   palette:
-    - media: "(prefers-color-scheme)"
+    - media: '(prefers-color-scheme)'
       toggle:
         icon: material/brightness-auto
         name: Passa al tema chiaro
-    - media: "(prefers-color-scheme: light)"
+    - media: '(prefers-color-scheme: light)'
       scheme: default
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-night
         name: Passa al tema scuro
-    - media: "(prefers-color-scheme: dark)"
+    - media: '(prefers-color-scheme: dark)'
       scheme: slate
       primary: custom
       accent: custom
