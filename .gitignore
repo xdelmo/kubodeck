@@ -46,3 +46,9 @@ public/manifold.wasm
 
 # MkDocs
 /site/
+
+# CI
+/test-results/
+/playwright-report/
+/.lighthouseci/
+/.claude/worktrees/

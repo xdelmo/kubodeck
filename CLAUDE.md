@@ -11,10 +11,16 @@ Next.js 16 App Router in static export (`output: 'export'`, deploy su Netlify), 
 
 ## Comandi
 
-- `npm run verify`: copia il WASM, `next typegen`, `tsc --noEmit`, `vitest run`, `next build`. Deve essere verde prima di ogni commit che tocca il codice.
+- `npm run verify`: copia il WASM, `eslint --max-warnings=0`, `next typegen`, `tsc --noEmit`, `vitest run`, `next build`. Deve essere verde prima di ogni commit che tocca il codice.
 - `npm test`: solo i test (il `pretest` copia `public/manifold.wasm`).
 - `npm run dev`: dev server.
+- `npm run e2e`: Playwright con axe su `out/` (serve prima `npm run build`); `npm run lhci`: Lighthouse CI sulle soglie di `lighthouserc.json`; `npm run format:check`: Prettier.
 - `public/manifold.wasm` è generato da `scripts/copy-wasm.mjs` e non va committato.
+
+## CI e merge
+
+- La CI (`.github/workflows/ci.yml`) lancia lint senza warning, format, typecheck, test, `npm audit --omit=dev --audit-level=high`, build, e2e e Lighthouse; il ruleset su main richiede il job `ci-ok` verde. Le PR hanno anche la review di Claude (`claude-review.yml`).
+- Una PR che tocca solo `*.md`, `docs/` o `mkdocs.yml` (controllo con `gh pr diff N --name-only`) la metto in auto-merge con `gh pr merge N --auto --merge`: GitHub la mergia quando `ci-ok` è verde. Ogni altra PR aspetta la review dell'utente.
 
 ## Geometria
 
