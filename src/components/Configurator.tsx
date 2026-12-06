@@ -26,6 +26,7 @@ function useLang(): [Lang, (l: Lang) => void] {
     } catch {}
     const next =
       saved === 'it' || saved === 'en' ? saved : navigator.language.startsWith('it') ? 'it' : 'en';
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLang(next);
   }, []);
   useEffect(() => {

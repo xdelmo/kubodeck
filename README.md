@@ -34,7 +34,7 @@ Richiede Node 24.
 - `npm install`: installa le dipendenze ed esegue lo script `prepare` (`husky`).
 - `npm run dev`: avvia il server di sviluppo (`next dev`).
 - `npm test`: copia il WASM (`prepare-assets`) ed esegue i test con `vitest run`.
-- `npm run verify`: copia il WASM, esegue `next typegen`, `tsc --noEmit`, `vitest run` e `next build`.
+- `npm run verify`: copia il WASM, esegue `eslint --max-warnings=0`, `next typegen`, `tsc --noEmit`, `vitest run` e `next build`.
 
 Struttura:
 
@@ -75,7 +75,7 @@ Requires Node 24.
 - `npm install`: installs dependencies and runs `prepare` (`husky`).
 - `npm run dev`: starts `next dev`.
 - `npm test`: copies WASM (`prepare-assets`) and runs `vitest run`.
-- `npm run verify`: copies WASM, runs `next typegen`, `tsc --noEmit`, `vitest run`, and `next build`.
+- `npm run verify`: copies WASM, runs `eslint --max-warnings=0`, `next typegen`, `tsc --noEmit`, `vitest run`, and `next build`.
 
 Structure:
 
