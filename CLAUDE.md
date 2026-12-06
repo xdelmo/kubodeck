@@ -14,7 +14,7 @@ Next.js 16 App Router in static export (`output: 'export'`, deploy su Netlify), 
 - `npm run verify`: copia il WASM, `eslint --max-warnings=0`, `next typegen`, `tsc --noEmit`, `vitest run`, `next build`. Deve essere verde prima di ogni commit che tocca il codice.
 - `npm test`: solo i test (il `pretest` copia `public/manifold.wasm`).
 - `npm run dev`: dev server.
-- `npm run e2e`: Playwright con axe su `out/` (serve prima `npm run build`); `npm run lhci`: Lighthouse CI sulle soglie di `lighthouserc.json`; `npm run format:check`: Prettier.
+- `npm run e2e`: Playwright con axe su `out/` (serve prima `npm run build`); `npm run lhci`: Lighthouse CI sulle soglie di `lighthouserc.json`.
 - `public/manifold.wasm` è generato da `scripts/copy-wasm.mjs` e non va committato.
 
 ## CI e merge
