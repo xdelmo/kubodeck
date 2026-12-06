@@ -88,6 +88,7 @@ export function useBoxModel(deps: Deps = {}) {
 
   useEffect(() => {
     mounted.current = true;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setConfig(decodeConfig(window.location.search));
     setFromUrl(true);
     return () => {
@@ -98,6 +99,7 @@ export function useBoxModel(deps: Deps = {}) {
   useEffect(() => {
     if (!fromUrl) return;
     const my = ++gen.current;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setPending(true);
     prepare(config).then(
       (make) => {

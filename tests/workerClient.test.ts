@@ -10,6 +10,7 @@ class FakeWorker {
   onerror: () => void = () => {};
   constructor() {
     constructions++;
+    // eslint-disable-next-line @typescript-eslint/no-this-alias
     instance = this;
   }
   postMessage(m: (typeof posted)[number]) {

@@ -91,7 +91,7 @@ function roundedPoly(verts: Array<{ p: Pt; r: number }>, ccw = true): Contour {
     const t = (r * cosA) / sinA;
     const ox = B[0] + dir[0] * (r / sinA);
     const oy = B[1] + dir[1] * (r / sinA);
-    let a1 = Math.atan2(B[1] + u[1] * t - oy, B[0] + u[0] * t - ox);
+    const a1 = Math.atan2(B[1] + u[1] * t - oy, B[0] + u[0] * t - ox);
     let a2 = Math.atan2(B[1] + v[1] * t - oy, B[0] + v[0] * t - ox);
     if (u[0] * v[1] - u[1] * v[0] < 0) {
       while (a2 <= a1) a2 += TAU;
